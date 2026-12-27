@@ -1,0 +1,95 @@
+/* Local typefaces. The Chinese subset contains only the name 朱立扬. */
+@font-face {
+  font-family: 'Noto Serif SC';
+  src: url('../fonts/name.ttf') format('truetype');
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../fonts/fraunces.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: 'Archivo';
+  src: url('../fonts/archivo.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 100 900;
+}
+
+/* ==========================================================================
+   SCIENCEFOLIO — tokens.css
+   The only file most people need to edit. Three decisions:
+   1) TYPE PACK   → set PACK in js/theme.js ('serif' default, or 'grotesk')
+   2) ACCENT      → uncomment one line below (or write your own hex)
+   3) COLORS      → paper / ink, if you want a different neutral
+   ========================================================================== */
+
+:root {
+  /* ---- neutrals ------------------------------------------------------- */
+  --paper: #faf9f5;
+  --ink: #242321;
+  --surface: #f3f1ea;
+
+  /* ---- 2) ACCENT ------------------------------------------------------
+     Light and dark values. */
+  --accent-light: #923e2f;
+  --accent-dark: #f0a693;
+  /* --accent-light: #2545d3;  --accent-dark: #8aa2ff;   cobalt  */
+  /* --accent-light: #1e6f50;  --accent-dark: #6fd1a8;   forest  */
+  /* --accent-light: #b4552d;  --accent-dark: #f0a07c;   rust    */
+  /* --accent-light: #6d28d9;  --accent-dark: #b99bff;   violet  */
+  --accent: var(--accent-light);
+
+  /* ---- 1) TYPE PACK 01 · GROTESK ---------------------- */
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-body: 'Archivo', system-ui, sans-serif;
+  --font-label: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-statement: var(--font-body);
+  --display-weight: 800;      /* name and page titles */
+  --display-tracking: -0.04em;
+  --display-leading: 0.95;
+  --head-weight: 700;         /* section headings */
+  --head-tracking: -0.03em;
+  --title-weight: 600;        /* entry, column and chapter titles */
+  --title-tracking: -0.015em;
+  --emph-weight: 700;
+  --emph-style: normal;
+  --label-transform: none;
+  --label-tracking: 0.04em;
+
+  /* ---- layout --------------------------------------------------------- */
+  --font-zh: 'Noto Serif SC', 'Songti SC', SimSun, 'Yu Mincho', serif;
+  --rule: 2px solid var(--ink);
+  --edge: clamp(20px, 5vw, 56px);
+  --wide: 960px;
+  --measure: 64ch;
+}
+
+/* ---- 1) TYPE PACK 02 · SERIF (social science & humanities) -------------
+   Activate by setting PACK = 'serif' in js/theme.js                       */
+html[data-pack="serif"] {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-statement: 'Fraunces', Georgia, serif;
+  --font-label: 'Archivo', system-ui, sans-serif;
+  --display-weight: 520;
+  --display-tracking: -0.015em;
+  --display-leading: 1;
+  --head-weight: 500;
+  --head-tracking: -0.015em;
+  --title-weight: 460;
+  --title-tracking: -0.005em;
+  --emph-weight: 600;
+  --emph-style: italic;
+  --label-transform: uppercase;
+  --label-tracking: 0.1em;
+}
+
+/* ---- dark mode (toggle in the footer) ---------------------------------- */
+html[data-theme="dark"] {
+  --paper: #141312;
+  --ink: #faf9f5;
+  --surface: #1d1b19;
+  --accent: var(--accent-dark);
+}

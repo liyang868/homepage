@@ -1,99 +1,61 @@
-<!DOCTYPE html>
-<!--
-    Plain-Academic by Vasilios Mavroudis
-    Released under the Simplified BSD License/FreeBSD (2-clause) License.
-    https://github.com/mavroudisv/plain-academic
--->
-
-<html lang="en">
+<!doctype html>
+<html lang="en" data-pack="serif">
 <head>
-  <title>Liyang Zhu</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liyang Zhu · 朱立扬</title>
+<meta name="description" content="Liyang Zhu (朱立扬), PhD student in Computer Science at Duke University. Ensemble-based protein design in the Donald Lab.">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/theme.js"></script>
 </head>
 <body>
-
-<!-- Navigation -->
-<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
-  <div class="container">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-        <span class="sr-only">Toggle navigation</span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-    </div>
-
-    <!-- Collect the nav links, forms, and other content for toggling -->
-    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-      <ul class="nav navbar-nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="#">Projects</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#">CV</a></li>
-      </ul>
-    </div>
-  </div>
+<nav class="nav" aria-label="Main">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="about.html">About</a>
+  <a href="research.html">Research</a>
+  <a href="work.html">Publications</a>
 </nav>
 
-<!-- Page Content -->
-<div class="container">
-  <div class="row">
+<main>
+  <header class="hero">
+    <figure class="portrait">
+      <img src="IMG_9092%20(1).JPG" width="2011" height="2011" alt="Liyang Zhu">
+    </figure>
+    <h1>Liyang Zhu <span class="name-zh" lang="zh-Hans">朱立扬</span></h1>
+    <p class="kicker"><span>PhD Student in Computer Science</span><span>Duke University</span></p>
+    <hr class="short-rule">
+    <p class="statement">I study ensemble-based protein design in the <a href="https://donaldlab.cs.duke.edu/people.php">Donald Lab</a>, advised by <a href="https://users.cs.duke.edu/~brd/">Professor Bruce R. Donald</a>.</p>
+    <ul class="profile-links">
+      <li><a href="mailto:liyang.zhu@duke.edu">Email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=ZoC_TvoAAAAJ&amp;hl=en">Google Scholar</a></li>
+      <li><a href="https://github.com/liyang868">GitHub</a></li>
+    </ul>
+  </header>
 
-    <!-- Sidebar (Contact Info and Links) -->
-    <div class="col-md-4">
-      <!-- Contact Info -->
-      <div style="font-family: 'Oswald', sans-serif; font-size: 32px;"><b>Liyang Zhu</b></div><br>
-      <p><b>liyang.zhu@duke.edu</b><br>
-      <p>Department of Computer Science<br>
-        Duke University<br>
-        308 Research Dr<br>
-        Durham, NC 27705<br>
-        US<br>
-      </p>
-      <img class="img-responsive" src="IMG_9092 (1).JPG" alt="" width="200"><br>
-
-      <!-- Links -->
-      <div style="margin-top: 20px;">
-        <dl>
-          <dd><a href="https://scholar.google.com/citations?user=ZoC_TvoAAAAJ&hl=en">Google Scholar</a></dd>
-          <dd><a href="#">Twitter</a></dd>
-          <dd><a href="#">LinkedIn</a></dd>
-        </dl>
-      </div>
+  <section class="section tint" id="publications" aria-labelledby="recent">
+    <div class="section-head">
+      <h2 id="recent">Recent publications</h2>
+      <hr class="short-rule">
     </div>
-
-    <!-- Entries Column -->
-    <div class="col-md-8">
-      <div style="margin-top:3%; text-align:justify;">
-        <p>Hi! My name is Liyang Zhu (朱立扬) and I am a first-year PhD student at Duke. Before that, I was a master's student at KAUST where I worked with Prof. <a href="https://shao3wangdi.github.io">Di Wang</a> on differentially private and truthful algorithms. I received my Bachelor of Arts degree in Mathematics at McGill University, where I was happy to be advised by Prof. Masoud Asgharian and Prof. Abbas Khalili.</p>
-        <p>My research interests are high-dimensional statistics and generative models.</p>
-      </div>
-
-      <!-- Publications -->
-      <div style="margin-top: 30px;" id="publications">
-        <h2>Publications</h2>
-        <strong>Peer-reviewed</strong><br/>
-        <ul>
-          <p class="paper" words="add, your, keywords, here">
-            <a href="https://openreview.net/forum?id=cVUOnF7iVp">Improved Analysis of Sparse Linear Regression in Local Differential Privacy Model</a><br>
-            <strong>ICLR 2024</strong><br>
-            Liyang Zhu*, Meng Ding*, Vaneet Aggarwal, Jinhui Xu, Di Wang
-          </p>
-        </ul>
-      </div>
+    <div class="entries">
+      <article class="entry">
+        <p class="when">arXiv · Preprint · 2026</p>
+        <h3><a href="work.html#packstar">PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design</a></h3>
+      </article>
+      <article class="entry">
+        <p class="when">Molecular Therapy Nucleic Acids · 2026</p>
+        <h3><a href="work.html#dual-mrna">Dual mRNA delivery corrects physical and biochemical deficits in a mouse model of trifunctional protein deficiency</a></h3>
+      </article>
     </div>
+    <p class="more"><a href="work.html">All publications</a></p>
+  </section>
+</main>
 
-  </div>
-</div>
-
-<!-- Other people may like it too! -->
-<a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
-
+<footer class="foot">
+  <a href="index.html">© 2026 Liyang Zhu</a>
+  <button type="button" class="toggle" data-theme-toggle hidden>Dark</button>
+  <a href="https://github.com/tuannguyen8390/sciencefolio">Sciencefolio</a>
+</footer>
 </body>
 </html>
